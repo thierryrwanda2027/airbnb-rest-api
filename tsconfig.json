@@ -1,0 +1,12 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",               // Compiles to modern JavaScript
+    "module": "CommonJS",             // Required module system for Node.js
+    "rootDir": "./src",               // Tells TypeScript where your source files are
+    "outDir": "./dist",               // Tells TypeScript where to put the compiled files
+    "strict": true,                   // Turns on strict type checking (No 'any' allowed)
+    "esModuleInterop": true,          // Helps import default modules correctly
+    "skipLibCheck": true,             // Speeds up compilation by skipping library checks
+    "forceConsistentCasingInFileNames": true
+  }
+}
